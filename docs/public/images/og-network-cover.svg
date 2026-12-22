@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" fill="none">
+  <rect width="1200" height="630" fill="#F8F7F3"/>
+  <rect x="28" y="28" width="1144" height="574" stroke="#DEDAD0" stroke-width="1"/>
+  <!-- Subtle technical grid -->
+  <g stroke="#EAE6DC" stroke-width="1">
+    <line x1="120" y1="28" x2="120" y2="602"/>
+    <line x1="300" y1="28" x2="300" y2="602"/>
+    <line x1="480" y1="28" x2="480" y2="602"/>
+    <line x1="660" y1="28" x2="660" y2="602"/>
+    <line x1="840" y1="28" x2="840" y2="602"/>
+    <line x1="1020" y1="28" x2="1020" y2="602"/>
+    <line x1="28" y1="150" x2="1172" y2="150"/>
+    <line x1="28" y1="315" x2="1172" y2="315"/>
+    <line x1="28" y1="480" x2="1172" y2="480"/>
+  </g>
+  <!-- Global routing arcs -->
+  <path d="M220 380 Q 430 160, 620 265" stroke="#A58B5E" stroke-width="1.8" stroke-dasharray="5 5"/>
+  <path d="M620 265 Q 780 180, 960 290" stroke="#A58B5E" stroke-width="1.8"/>
+  <path d="M220 380 Q 520 460, 760 365" stroke="#171715" stroke-width="1.2" opacity="0.45"/>
+  <path d="M760 365 Q 870 340, 960 290" stroke="#171715" stroke-width="1.2" opacity="0.45"/>
+  <!-- Nodes -->
+  <circle cx="220" cy="380" r="14" fill="#F1EFE8" stroke="#171715" stroke-width="1.6"/>
+  <circle cx="220" cy="380" r="5" fill="#171715"/>
+  <circle cx="620" cy="265" r="18" fill="#F8F7F3" stroke="#A58B5E" stroke-width="2"/>
+  <circle cx="620" cy="265" r="6" fill="#A58B5E"/>
+  <circle cx="760" cy="365" r="12" fill="#F1EFE8" stroke="#171715" stroke-width="1.4"/>
+  <circle cx="960" cy="290" r="14" fill="#F1EFE8" stroke="#A58B5E" stroke-width="1.6"/>
+  <circle cx="960" cy="290" r="5" fill="#A58B5E"/>
+  <!-- Labels -->
+  <text x="160" y="425" font-family="sans-serif" font-size="14" fill="#55534E" letter-spacing="2">LOCAL CLIENT</text>
+  <text x="560" y="232" font-family="sans-serif" font-size="14" fill="#A58B5E" letter-spacing="2">PROXY NODE · HK / JP / SG</text>
+  <text x="720" y="405" font-family="sans-serif" font-size="14" fill="#55534E" letter-spacing="2">RELAY</text>
+  <text x="905" y="262" font-family="sans-serif" font-size="14" fill="#171715" letter-spacing="2">TARGET · US / AI</text>
+  <text x="76" y="102" font-family="Georgia, serif" font-size="40" fill="#171715" letter-spacing="1">2027 梯子推荐与翻墙机场选购指南</text>
+  <text x="76" y="136" font-family="sans-serif" font-size="16" fill="#A58B5E" letter-spacing="4">2027FQTIZI.BLOG · NETWORK RESEARCH &amp; AIRPORT ARCHIVE</text>
+  <text x="76" y="556" font-family="sans-serif" font-size="14" fill="#78746C">全球网络连接架构示意图（非实时测速） · 12家品牌档案 · 70篇原创知识指南</text>
+</svg>

@@ -1,0 +1,27 @@
+/* IVORY EDITORIAL Design Tokens - 2027fqtizi.blog */
+:root {
+  /* Core Palette (Strict 5-color discipline) */
+  --ivory-bg: #F8F7F3;
+  --ivory-surface: #F1EFE8;
+  --ivory-surface-deep: #E9E6DC;
+  --ivory-ink: #171715;
+  --ivory-body: #55534E;
+  --ivory-muted: #78746C;
+  --ivory-gold: #A58B5E;
+  --ivory-gold-soft: rgba(165, 139, 94, 0.14);
+  --ivory-line: rgba(23, 23, 21, 0.11);
+  --ivory-line-strong: rgba(23, 23, 21, 0.22);
+
+  /* Typography */
+  --font-serif-en: 'Bodoni Moda', 'Didot', 'Bodoni MT', Georgia, serif;
+  --font-serif-zh: 'Noto Serif SC', 'Songti SC', 'STSong', 'SimSun', Georgia, serif;
+  --font-sans: -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+
+  /* Spacing & Layout */
+  --editorial-max: 1320px;
+  --editorial-pad: clamp(20px, 4vw, 56px);
+  --section-space: clamp(72px, 9vw, 136px);
+
+  /* Motion */
+  --ease-editorial: cubic-bezier(0.22, 1, 0.36, 1);
+}

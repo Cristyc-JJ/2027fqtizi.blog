@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 540" fill="none">
+  <rect width="800" height="540" fill="#F1EFE8"/>
+  <!-- Desktop Client Window Frame -->
+  <rect x="44" y="48" width="520" height="390" fill="#F8F7F3" stroke="#171715" stroke-width="1.2"/>
+  <rect x="44" y="48" width="520" height="38" fill="#EAE6DC"/>
+  <circle cx="68" cy="67" r="5" fill="#C9C3B6"/>
+  <circle cx="86" cy="67" r="5" fill="#C9C3B6"/>
+  <circle cx="104" cy="67" r="5" fill="#A58B5E"/>
+  <text x="130" y="72" font-family="sans-serif" font-size="11" fill="#55534E" letter-spacing="1">CLASH VERGE REV · MIHOMO</text>
+  <!-- Sidebar -->
+  <rect x="44" y="86" width="132" height="352" fill="#F4F2EC" stroke="#E0DCD1" stroke-width="1"/>
+  <rect x="58" y="108" width="104" height="28" fill="#171715"/>
+  <text x="72" y="126" font-family="sans-serif" font-size="11" fill="#F8F7F3">代理 · Proxies</text>
+  <text x="72" y="164" font-family="sans-serif" font-size="11" fill="#55534E">订阅 · Profiles</text>
+  <text x="72" y="196" font-family="sans-serif" font-size="11" fill="#55534E">规则 · Rules</text>
+  <text x="72" y="228" font-family="sans-serif" font-size="11" fill="#55534E">连接 · Logs</text>
+  <text x="72" y="260" font-family="sans-serif" font-size="11" fill="#55534E">设置 · Settings</text>
+  <!-- Main Area Node Rows -->
+  <text x="196" y="120" font-family="sans-serif" font-size="12" font-weight="600" fill="#171715">策略组：节点选择（示例界面）</text>
+  <rect x="196" y="138" width="166" height="62" fill="#FFFFFF" stroke="#A58B5E" stroke-width="1.5"/>
+  <text x="210" y="164" font-family="sans-serif" font-size="12" font-weight="600" fill="#171715">香港节点 · HK</text>
+  <text x="210" y="184" font-family="sans-serif" font-size="10.5" fill="#A58B5E">已选中 · 规则模式</text>
+
+  <rect x="376" y="138" width="166" height="62" fill="#FFFFFF" stroke="#DEDAD0" stroke-width="1"/>
+  <text x="390" y="164" font-family="sans-serif" font-size="12" fill="#171715">日本节点 · JP</text>
+  <text x="390" y="184" font-family="sans-serif" font-size="10.5" fill="#78746C">备用出口</text>
+
+  <rect x="196" y="216" width="166" height="62" fill="#FFFFFF" stroke="#DEDAD0" stroke-width="1"/>
+  <text x="210" y="242" font-family="sans-serif" font-size="12" fill="#171715">新加坡节点 · SG</text>
+  <text x="210" y="262" font-family="sans-serif" font-size="10.5" fill="#78746C">AI 常用地区</text>
+
+  <rect x="376" y="216" width="166" height="62" fill="#FFFFFF" stroke="#DEDAD0" stroke-width="1"/>
+  <text x="390" y="242" font-family="sans-serif" font-size="12" fill="#171715">美国节点 · US</text>
+  <text x="390" y="262" font-family="sans-serif" font-size="10.5" fill="#78746C">流媒体 / 办公</text>
+
+  <!-- Toggles -->
+  <rect x="196" y="302" width="346" height="106" fill="#F1EFE8" stroke="#E0DCD1"/>
+  <text x="214" y="332" font-family="sans-serif" font-size="11.5" fill="#171715">系统代理 (System Proxy)</text>
+  <rect x="486" y="318" width="38" height="20" fill="#171715"/><circle cx="514" cy="328" r="6" fill="#F8F7F3"/>
+  <text x="214" y="374" font-family="sans-serif" font-size="11.5" fill="#171715">TUN 虚拟网卡模式</text>
+  <rect x="486" y="360" width="38" height="20" fill="#A58B5E"/><circle cx="514" cy="370" r="6" fill="#F8F7F3"/>
+
+  <!-- Mobile Client Frame -->
+  <rect x="596" y="106" width="160" height="332" fill="#F8F7F3" stroke="#171715" stroke-width="1.3"/>
+  <rect x="646" y="118" width="60" height="5" fill="#D5D0C5"/>
+  <text x="676" y="154" text-anchor="middle" font-family="sans-serif" font-size="11.5" font-weight="600" fill="#171715">Shadowrocket</text>
+  <rect x="614" y="174" width="124" height="34" fill="#171715"/>
+  <text x="676" y="195" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#F8F7F3">已开启代理</text>
+  <rect x="614" y="226" width="124" height="44" fill="#FFFFFF" stroke="#DEDAD0"/>
+  <text x="626" y="252" font-family="sans-serif" font-size="10.5" fill="#55534E">全局路由：配置</text>
+  <rect x="614" y="282" width="124" height="44" fill="#FFFFFF" stroke="#A58B5E"/>
+  <text x="626" y="308" font-family="sans-serif" font-size="10.5" fill="#171715">Subscribe 订阅</text>
+  <text x="44" y="490" font-family="sans-serif" font-size="11" fill="#78746C">全平台客户端界面结构示意图：Windows / macOS / iOS / Android</text>
+</svg>

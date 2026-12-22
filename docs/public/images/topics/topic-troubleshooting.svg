@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 540" fill="none">
+  <rect width="800" height="540" fill="#F1EFE8"/>
+  <text x="48" y="56" font-family="sans-serif" font-size="12" fill="#A58B5E" letter-spacing="3">DIAGNOSTICS · 4-LAYER TROUBLESHOOTING</text>
+  <line x1="48" y1="74" x2="752" y2="74" stroke="#D8D3C8"/>
+  <!-- 4 Horizontal Diagnostic Layers -->
+  <rect x="48" y="106" width="704" height="72" fill="#F8F7F3" stroke="#DEDAD0"/>
+  <text x="72" y="138" font-family="Georgia, serif" font-size="22" fill="#A58B5E">01</text>
+  <text x="126" y="138" font-family="sans-serif" font-size="15" font-weight="600" fill="#171715">本地网络与系统时间</text>
+  <text x="126" y="162" font-family="sans-serif" font-size="12" fill="#78746C">Wi-Fi 连通性 · 自动同步时间（避免 TLS 校验失败）</text>
+  <text x="716" y="146" text-anchor="end" font-family="sans-serif" font-size="11" fill="#A58B5E">LAYER 1</text>
+
+  <rect x="48" y="198" width="704" height="72" fill="#F8F7F3" stroke="#DEDAD0"/>
+  <text x="72" y="230" font-family="Georgia, serif" font-size="22" fill="#A58B5E">02</text>
+  <text x="126" y="230" font-family="sans-serif" font-size="15" font-weight="600" fill="#171715">系统代理与端口冲突</text>
+  <text x="126" y="254" font-family="sans-serif" font-size="12" fill="#78746C">System Proxy 开关 · 浏览器扩展冲突 · 安全软件拦截</text>
+  <text x="716" y="238" text-anchor="end" font-family="sans-serif" font-size="11" fill="#A58B5E">LAYER 2</text>
+
+  <rect x="48" y="290" width="704" height="72" fill="#F8F7F3" stroke="#A58B5E" stroke-width="1.3"/>
+  <text x="72" y="322" font-family="Georgia, serif" font-size="22" fill="#A58B5E">03</text>
+  <text x="126" y="322" font-family="sans-serif" font-size="15" font-weight="600" fill="#171715">DNS 解析与规则分流</text>
+  <text x="126" y="346" font-family="sans-serif" font-size="12" fill="#78746C">Fake-IP 模式 · 规则误判 · TUN 虚拟网卡接管状态</text>
+  <text x="716" y="330" text-anchor="end" font-family="sans-serif" font-size="11" fill="#A58B5E">LAYER 3</text>
+
+  <rect x="48" y="382" width="704" height="72" fill="#171715"/>
+  <text x="72" y="414" font-family="Georgia, serif" font-size="22" fill="#A58B5E">04</text>
+  <text x="126" y="414" font-family="sans-serif" font-size="15" font-weight="600" fill="#F8F7F3">订阅状态与远端节点</text>
+  <text x="126" y="438" font-family="sans-serif" font-size="12" fill="#B5B0A4">流量余量 · 套餐有效期 · 订阅拉取失败 · 节点地区限制</text>
+  <text x="716" y="422" text-anchor="end" font-family="sans-serif" font-size="11" fill="#A58B5E">LAYER 4</text>
+
+  <text x="48" y="494" font-family="sans-serif" font-size="11" fill="#78746C">网络故障分层排查框架：由近及远定位真实原因</text>
+</svg>

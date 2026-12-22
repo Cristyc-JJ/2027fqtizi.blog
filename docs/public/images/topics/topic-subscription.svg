@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 540" fill="none">
+  <rect width="800" height="540" fill="#171715"/>
+  <rect x="34" y="34" width="732" height="472" stroke="#3A3832" stroke-width="1"/>
+  <text x="62" y="76" font-family="sans-serif" font-size="11" fill="#A58B5E" letter-spacing="3">CONFIG · SUBSCRIPTION &amp; RULES (YAML)</text>
+  <line x1="62" y1="94" x2="738" y2="94" stroke="#2D2B26"/>
+  <g font-family="monospace" font-size="14">
+    <text x="62" y="136" fill="#A58B5E">mode:</text><text x="130" y="136" fill="#F8F7F3">rule</text>
+    <text x="62" y="170" fill="#A58B5E">mixed-port:</text><text x="172" y="170" fill="#F8F7F3">7897</text>
+    <text x="62" y="204" fill="#A58B5E">dns:</text>
+    <text x="86" y="236" fill="#B5B0A4">enable: true</text>
+    <text x="86" y="268" fill="#B5B0A4">enhanced-mode: fake-ip</text>
+    <text x="62" y="310" fill="#A58B5E">proxy-groups:</text>
+    <text x="86" y="342" fill="#F8F7F3">- name: "AI-FIXED-REGION"</text>
+    <text x="104" y="372" fill="#B5B0A4">type: select</text>
+    <text x="62" y="414" fill="#A58B5E">rules:</text>
+    <text x="86" y="446" fill="#F8F7F3">- DOMAIN-SUFFIX,openai.com,AI-FIXED-REGION</text>
+    <text x="86" y="476" fill="#A58B5E">- GEOIP,CN,DIRECT</text>
+  </g>
+</svg>

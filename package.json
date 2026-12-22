@@ -1,0 +1,17 @@
+{
+  "name": "2027fqtizi-blog",
+  "version": "1.0.0",
+  "private": true,
+  "description": "2027翻墙梯子研究所 - 奢华画册式翻墙知识科普、客户端教程、AI工具指南与梯子推荐平台",
+  "type": "module",
+  "scripts": {
+    "dev": "vitepress dev docs",
+    "build": "vitepress build docs",
+    "preview": "vitepress preview docs",
+    "audit": "node scripts/audit-site.mjs"
+  },
+  "devDependencies": {
+    "vitepress": "^1.6.3",
+    "vue": "^3.5.13"
+  }
+}
