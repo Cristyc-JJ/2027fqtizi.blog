@@ -15,6 +15,7 @@ export interface BrandRecord {
   featured: boolean
   badge?: string
   registerUrl: string
+  registerUrls?: string[]
   logoPath: string
   logoStatus: 'verified'
   couponCode: string
@@ -45,7 +46,12 @@ export const BRANDS: BrandRecord[] = [
     englishName: 'EdgeNova',
     featured: true,
     badge: '全站主推 #01',
-    registerUrl: 'https://cristyc.edgenovaaff.cc/#/register?code=WWiIvxL9',
+    registerUrl: 'https://vip01.edgenovaaff.cc/#/register?code=WWiIvxL9',
+    registerUrls: [
+      'https://vip02.edgenovaaff.cc/#/register?code=WWiIvxL9',
+      'https://vip03.edgenovaaff.cc/#/register?code=WWiIvxL9',
+      'https://vip01.edgenovaaff.cc/#/register?code=WWiIvxL9'
+    ],
     logoPath: '/images/logos/brands/edgenova.webp',
     logoStatus: 'verified',
     couponCode: 'xk808',
@@ -393,3 +399,23 @@ export const BRANDS: BrandRecord[] = [
 
 export const FEATURED_BRAND = BRANDS[0]
 export const ARCHIVE_BRANDS = BRANDS.slice(1)
+
+export function getBrandRegisterUrl(
+  brand: Pick<BrandRecord, 'registerUrl' | 'registerUrls'>
+): string {
+  const pool = brand.registerUrls
+  if (pool && pool.length > 0) {
+    return pool[Math.floor(Math.random() * pool.length)]
+  }
+  return brand.registerUrl
+}
+
+export function randomizeBrandLink(
+  event: Event,
+  brand: Pick<BrandRecord, 'registerUrl' | 'registerUrls'>
+): void {
+  const target = event.currentTarget
+  if (target instanceof HTMLAnchorElement && brand.registerUrls && brand.registerUrls.length > 0) {
+    target.href = getBrandRegisterUrl(brand)
+  }
+}

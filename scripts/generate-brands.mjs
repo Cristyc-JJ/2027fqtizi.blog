@@ -8,7 +8,12 @@ fs.mkdirSync(BRANDS_DIR, { recursive: true })
 const brands = [
   {
     rank: 1, slug: 'edgenova', name: '边缘节点', en: 'EdgeNova', featured: true,
-    url: 'https://cristyc.edgenovaaff.cc/#/register?code=WWiIvxL9',
+    url: 'https://vip01.edgenovaaff.cc/#/register?code=WWiIvxL9',
+    urls: [
+      'https://vip02.edgenovaaff.cc/#/register?code=WWiIvxL9',
+      'https://vip03.edgenovaaff.cc/#/register?code=WWiIvxL9',
+      'https://vip01.edgenovaaff.cc/#/register?code=WWiIvxL9'
+    ],
     logo: '/images/logos/brands/edgenova.webp', code: 'xk808',
     line: '全线 IPLC 专线', nodes: '200+ 全球节点（第三方资料）', mult: '1x（高峰不降速）',
     proto: 'V2Ray / Trojan / Shadowsocks', dev: '不限设备数（Win / Mac / iOS / Android）',

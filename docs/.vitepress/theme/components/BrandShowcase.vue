@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { BRANDS, FEATURED_BRAND } from '../../data/brands'
+import { BRANDS, FEATURED_BRAND, randomizeBrandLink } from '../../data/brands'
 </script>
 
 <template>
@@ -37,6 +37,8 @@ import { BRANDS, FEATURED_BRAND } from '../../data/brands'
             target="_blank"
             rel="noopener noreferrer sponsored nofollow"
             class="ed-btn-primary"
+            @click="randomizeBrandLink($event, FEATURED_BRAND)"
+            @auxclick="randomizeBrandLink($event, FEATURED_BRAND)"
           >
             立即前往边缘节点注册 ↗
           </a>
@@ -129,6 +131,8 @@ import { BRANDS, FEATURED_BRAND } from '../../data/brands'
             target="_blank"
             rel="noopener noreferrer sponsored nofollow"
             class="rank-btn-go"
+            @click="randomizeBrandLink($event, brand)"
+            @auxclick="randomizeBrandLink($event, brand)"
           >
             官网注册 ↗
           </a>

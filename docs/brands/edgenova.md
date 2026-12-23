@@ -6,6 +6,10 @@ date: 2026-12-22
 article: false
 ---
 
+<script setup lang="ts">
+import { FEATURED_BRAND, randomizeBrandLink } from '../.vitepress/data/brands'
+</script>
+
 <div style="display:flex;align-items:center;gap:16px;margin:8px 0 18px;">
   <img src="/images/logos/brands/edgenova.webp" alt="边缘节点 官方 Logo" width="56" height="56" style="width:56px;height:56px;object-fit:contain;background:#fff;border:1px solid #dedad0;padding:4px;" />
   <div>
@@ -37,7 +41,7 @@ article: false
 | 设备数量 | 不限设备数（Win / Mac / iOS / Android） |
 | AI / 流媒体兼容 | 支持 ChatGPT 等主流 AI 工具（建议避开香港节点）及常见流媒体解锁 |
 | 参考优惠码 | `xk808` |
-| 官方注册入口 | <a href="https://cristyc.edgenovaaff.cc/#/register?code=WWiIvxL9" target="_blank" rel="noopener noreferrer sponsored nofollow">前往 边缘节点 官方注册页 ↗</a> |
+| 官方注册入口 | <a :href="FEATURED_BRAND.registerUrl" target="_blank" rel="noopener noreferrer sponsored nofollow" @click="randomizeBrandLink($event, FEATURED_BRAND)" @auxclick="randomizeBrandLink($event, FEATURED_BRAND)">前往 边缘节点 官方注册页 ↗</a> |
 
 > **商业披露与核验说明**：本页包含推广注册链接。所有参考价格、优惠码与节点规模信息来源于公开资料整理，下单前请务必以官方网站实时结算页公示为准。
 

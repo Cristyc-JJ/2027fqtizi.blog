@@ -2,7 +2,7 @@
 import DefaultTheme from 'vitepress/theme'
 import { useData } from 'vitepress'
 import EditorialHome from './components/EditorialHome.vue'
-import { FEATURED_BRAND } from '../data/brands'
+import { FEATURED_BRAND, randomizeBrandLink } from '../data/brands'
 
 const { Layout } = DefaultTheme
 const { frontmatter } = useData()
@@ -35,7 +35,13 @@ const { frontmatter } = useData()
           <p class="ed-aside-promo__note">折算价需按年付费并叠加优惠券，以官网实时公示为准。</p>
           <div class="ed-aside-promo__links">
             <a :href="`/brands/${FEATURED_BRAND.slug}`">完整榜单/档案</a>
-            <a :href="FEATURED_BRAND.registerUrl" target="_blank" rel="noopener noreferrer sponsored nofollow">官方注册 ↗</a>
+            <a
+              :href="FEATURED_BRAND.registerUrl"
+              target="_blank"
+              rel="noopener noreferrer sponsored nofollow"
+              @click="randomizeBrandLink($event, FEATURED_BRAND)"
+              @auxclick="randomizeBrandLink($event, FEATURED_BRAND)"
+            >官方注册 ↗</a>
           </div>
         </div>
       </template>
